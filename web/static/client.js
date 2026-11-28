@@ -1,7 +1,7 @@
 "use strict";
 
 (function () {
-  const districts = ["Tất cả khu vực", "Hải Châu", "Thanh Khê", "Sơn Trà", "Ngũ Hành Sơn", "Liên Chiểu", "Cẩm Lệ", "Hòa Vang", "Chưa rõ"];
+  const districts = ["Tất cả khu vực", "Hải Châu", "Thanh Khê", "Sơn Trà", "Ngũ Hành Sơn", "Liên Chiểu", "Cẩm Lệ", "Hòa Vang", "Quảng Nam", "Chưa rõ"];
   const icons = { "Giấy tờ": "🪪", "Ví & túi": "👛", "Điện tử": "📱", "Chìa khóa": "🔑", "Thú cưng": "🐈", "Khác": "📦" };
   const cards = document.getElementById("cards");
   const searchInput = document.getElementById("search-input");
@@ -129,7 +129,7 @@
     const registering = mode === "register";
     document.getElementById("auth-title").textContent = registering ? "Tạo tài khoản" : "Đăng nhập";
     document.getElementById("auth-subtitle").textContent = registering
-      ? "Tham gia cộng đồng tìm đồ thất lạc Đà Nẵng."
+      ? "Tham gia cộng đồng tìm đồ thất lạc Đà Nẵng & Quảng Nam."
       : "Đăng nhập để đăng tin và xác minh chủ món đồ.";
     document.getElementById("auth-submit").textContent = registering ? "Tạo tài khoản" : "Đăng nhập";
     document.getElementById("auth-name-field").hidden = !registering;
